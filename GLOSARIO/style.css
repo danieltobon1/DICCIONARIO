@@ -1,0 +1,354 @@
+:root{
+
+/* COLORES NEON */
+
+--primary-color:#000000;
+
+--accent-color:#39ff14;
+
+--bg-color:#000000;
+
+--card-bg:#050505;
+
+--text-color:#39ff14;
+
+
+/* COLORES ESPECIALES */
+
+--soap-color:#00ffcc;
+
+--rest-color:#39ff14;
+
+--std-color:#00ffaa;
+
+}
+
+
+
+/* GENERAL */
+
+body{
+
+font-family:'Roboto',sans-serif;
+
+background-color:var(--bg-color);
+
+margin:0;
+
+padding:0;
+
+color:var(--text-color);
+
+line-height:1.6;
+
+}
+
+
+
+/* HEADER NEON */
+
+.main-header{
+
+background:black;
+
+color:#39ff14;
+
+padding:40px 20px;
+
+text-align:center;
+
+border-bottom:2px solid #39ff14;
+
+}
+
+
+
+/* TITULO PRINCIPAL */
+
+.main-header h1{
+
+margin:0;
+
+font-size:3rem;
+
+text-shadow:
+
+0 0 5px #39ff14,
+
+0 0 15px #39ff14,
+
+0 0 30px #39ff14;
+
+}
+
+
+
+.subtitle{
+
+color:#00ffcc;
+
+}
+
+
+
+.student-info{
+
+color:#00ffaa;
+
+}
+
+
+
+
+
+/* BUSCADOR */
+
+.search-container{
+
+margin-top:20px;
+
+}
+
+
+
+#buscador{
+
+width:100%;
+
+max-width:600px;
+
+padding:15px;
+
+border-radius:30px;
+
+border:2px solid #39ff14;
+
+font-size:16px;
+
+background:black;
+
+color:#39ff14;
+
+outline:none;
+
+transition:0.3s;
+
+}
+
+
+
+/* EFECTO NEON */
+
+#buscador:focus{
+
+box-shadow:
+
+0 0 10px #39ff14,
+
+0 0 20px #39ff14;
+
+transform:scale(1.03);
+
+}
+
+
+
+#contador-resultados{
+
+display:block;
+
+margin-top:10px;
+
+font-size:0.9rem;
+
+color:#00ffaa;
+
+}
+
+
+
+
+
+/* GRID */
+
+.grid-container{
+
+display:grid;
+
+grid-template-columns:
+
+repeat(auto-fit,minmax(350px,1fr));
+
+gap:25px;
+
+max-width:1200px;
+
+margin:40px auto;
+
+padding:0 20px;
+
+}
+
+
+
+
+
+/* TARJETAS NEON */
+
+.tarjeta{
+
+background:var(--card-bg);
+
+border-radius:12px;
+
+padding:25px;
+
+border:2px solid #39ff14;
+
+transition:0.3s;
+
+display:flex;
+
+flex-direction:column;
+
+}
+
+
+
+/* EFECTO HOVER */
+
+.tarjeta:hover{
+
+transform:translateY(-5px);
+
+box-shadow:
+
+0 0 15px #39ff14,
+
+0 0 30px #39ff14;
+
+}
+
+
+
+
+
+/* TITULO TARJETA */
+
+.tarjeta h3{
+
+margin-top:0;
+
+color:#39ff14;
+
+border-bottom:1px solid #39ff14;
+
+padding-bottom:10px;
+
+font-size:22px;
+
+}
+
+
+
+
+
+/* DEFINICION */
+
+.definicion{
+
+font-size:0.95rem;
+
+margin-bottom:15px;
+
+color:#00ffaa;
+
+}
+
+
+
+
+
+/* SECCION EXTRA */
+
+.seccion-extra{
+
+background:black;
+
+padding:10px;
+
+border-radius:8px;
+
+margin-top:auto;
+
+font-size:0.85rem;
+
+border:1px solid #39ff14;
+
+}
+
+
+
+
+
+/* RELACION */
+
+.relacion{
+
+color:#00ffcc;
+
+font-weight:bold;
+
+display:block;
+
+margin-bottom:5px;
+
+}
+
+
+
+
+
+/* TAGS */
+
+.tag{
+
+display:inline-block;
+
+padding:6px 14px;
+
+border-radius:20px;
+
+font-size:0.75rem;
+
+font-weight:bold;
+
+color:black;
+
+background:#39ff14;
+
+margin-top:10px;
+
+}
+
+
+
+
+
+/* FOOTER */
+
+footer{
+
+text-align:center;
+
+padding:20px;
+
+background:black;
+
+color:#39ff14;
+
+border-top:2px solid #39ff14;
+
+margin-top:40px;
+
+}
